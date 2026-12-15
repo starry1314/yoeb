@@ -98,9 +98,9 @@
 /////////
 [Type] == "Nightmare Map" # [StashItem] == "true" // 夢魘地圖
 [Type] == "Map (Tier 16)" && [map_zana_influence] >= "1" # [ForceSellItem] == "true" // T16.5 本源(Zana/Originator)地圖 → 販售（置於 T16 存倉規則之前才會生效）
-[Type] == "Map (Tier 16)" && [Rarity] == "Normal" # [StashItem] == "true"
-[Type] == "Map (Tier 16)" && [Rarity] == "Magic" # [StashItem] == "true" 
-[Type] == "Map (Tier 16)" && [Rarity] == "Rare" # [StashItem] == "true" 
+//[Type] == "Map (Tier 16)" && [Rarity] == "Normal" # [StashItem] == "true"
+//[Type] == "Map (Tier 16)" && [Rarity] == "Magic" # [StashItem] == "true" 
+//[Type] == "Map (Tier 16)" && [Rarity] == "Rare" # [StashItem] == "true" 
 //[Type] == "Map (Tier 16)" && [Rarity] == "Unique" # [ForceSellItem] == "true"
 
 ////////////////////////////////ForceSell/////////////////////////////////
